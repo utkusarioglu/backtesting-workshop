@@ -15,4 +15,4 @@ sleep 10
 database_id=$(gh run list --json databaseId -q '.[0].databaseId')
 gh run watch "${database_id}"
 gh run view "${database_id}" --log > "${artifact_path}/gh.log"
-gh run download -n "${run_name}" -D "${artifact_path}"
+gh run download -n "${run_name}Artifacts" -D "${artifact_path}"

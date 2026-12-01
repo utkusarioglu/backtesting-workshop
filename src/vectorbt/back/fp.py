@@ -33,7 +33,7 @@ slope, intercept, *_ = linregress(num, close.values)
 with plt.style.context(
     {
         "axes.edgecolor": "red",
-        "axes.facecolor": "green",
+        "axes.facecolor": "gray",
         "figure.edgecolor": "purple",
         "figure.facecolor": "black",
         "text.color": "yellow",
