@@ -19,5 +19,6 @@
   ],
   "workbench.editor.limit.enabled": true,
   "workbench.editor.limit.value": 3,
-  "python.defaultInterpreterPath": "/opt/conda/envs/econ/bin/python"
+  "python.defaultInterpreterPath": "/opt/conda/envs/econ/bin/python",
+  "python-envs.defaultEnvManager": "ms-python.python:system"
 }

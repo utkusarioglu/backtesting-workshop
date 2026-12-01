@@ -1,0 +1,122 @@
+-- WITH 
+--   gdp_regr AS (
+--   SELECT 
+--     country_name
+--     , ROUND(regr_slope(g.ppp, EXTRACT(YEAR FROM g.year)::NUMERIC)::NUMERIC, 2) AS slope
+--     , ROUND(regr_intercept(g.ppp, EXTRACT(YEAR FROM g.year)::NUMERIC)::NUMERIC, 2) AS intercept
+--   FROM gdp AS g
+--   GROUP BY country_name
+-- )
+-- SELECT 
+--   * 
+-- FROM gdp_regr
+-- WHERE 
+--   slope != 'NaN'
+--   AND intercept != 'NaN'
+-- ORDER BY slope
+-- ;
+
+-- WITH
+--   cleaned AS (
+--     SELECT DISTINCT
+--       country_name
+--       , ppp AS ppp_current
+--       , lag(ppp) OVER (PARTITION BY country_name ORDER BY year) as ppp_prev
+--       , extract(YEAR from year)::NUMERIC AS year
+--     FROM gdp
+--     WHERE 
+--       ppp IS NOT NULL
+--       AND ppp != 'NaN' 
+--   ),
+--   margin AS (
+--     SELECT 
+--       country_name
+--       , year
+--       , (ppp_current - ppp_prev) / ppp_prev AS ppp_growth
+--     FROM cleaned
+--   ),
+--   regression AS (
+--     SELECT
+--       country_name
+--       , regr_slope(ppp_growth, year)::NUMERIC AS slope
+--       , regr_intercept(ppp_growth, year)::NUMERIC AS intercept
+--     FROM margin
+--     GROUP BY country_name
+--   )
+-- SELECT 
+--   country_name
+--   , round(slope * 100, 4) AS slope
+--   , round(intercept, 2) AS intercept
+-- FROM regression
+-- ORDER BY slope DESC 
+-- ;
+
+-- * ANKI
+-- WITH growth AS (
+--   SELECT
+--     country_name,
+--     extract(YEAR from year)::NUMERIC AS year,
+--     (ppp - lag(ppp) OVER w) / lag(ppp) OVER w AS ppp_growth
+--   FROM gdp
+--   WHERE
+--     ppp IS NOT NULL
+--     AND ppp != 'NaN'
+--   WINDOW w AS (
+--     PARTITION BY country_name
+--     ORDER BY year
+--   )
+-- )
+-- SELECT
+--   country_name,
+--   round(regr_slope(ppp_growth, year)::NUMERIC, 2) AS slope,
+--   round(regr_intercept(ppp_growth, year)::NUMERIC, 2) AS intercept
+-- FROM growth
+-- GROUP BY country_name
+-- ORDER BY slope DESC
+-- ;
+
+
+-- does something else
+-- SELECT 
+--   country_name
+--   , regr_slope(ppp_growth, year) AS slope
+--   , regr_intercept(ppp_growth, year) AS intercept
+-- FROM(
+--   SELECT
+--     country_name,
+--     EXTRACT(YEAR FROM year) AS year,
+--     (ppp - lag(ppp) OVER w) / lag(ppp) OVER w AS ppp_growth
+--   FROM gdp
+--   WINDOW w AS (
+--     PARTITION BY country_name 
+--     ORDER BY year
+--   )
+-- )
+-- GROUP BY country_name
+-- ORDER BY slope DESC
+-- ;
+
+-- * ANKI
+-- SELECT
+--   country_name
+--   , round(regr_slope(ppp_growth, year)::NUMERIC, 2) AS slope
+--   , round(regr_intercept(ppp_growth, year)::NUMERIC, 2) AS intercept
+-- FROM (
+--   SELECT
+--     country_name
+--     , year
+--     , (ppp - ppp_prev) / ppp_prev AS ppp_growth
+--   FROM (
+--     SELECT
+--       country_name
+--       , extract(YEAR FROM year)::NUMERIC AS year
+--       , ppp::NUMERIC
+--       , lag(ppp::NUMERIC) OVER w AS ppp_prev
+--     FROM gdp
+--     WHERE ppp IS NOT NULL AND ppp != 'NaN'
+--     WINDOW w AS (PARTITION BY country_name ORDER BY year)
+--   )
+-- )
+-- GROUP BY country_name
+-- ORDER BY slope DESC
+-- ;

@@ -6,6 +6,7 @@
   ],
   "service": "backtesting-workshop",
   "workspaceFolder": "/utkusarioglu-com/workshops/backtesting-workshop",
+  "shutdownAction": "stopCompose",
   "customizations": {
     "vscode": {
       "settings": {

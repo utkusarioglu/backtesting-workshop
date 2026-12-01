@@ -10,3 +10,4 @@ __pycache__
 /artifacts
 /.certs
 /.ignore
+src/sql/artifacts
