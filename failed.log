@@ -1,274 +1,274 @@
-lang-test	Set up job	﻿2026-12-01T17:07:03.6995914Z Current runner version: '2.338.2'
-lang-test	Set up job	2026-12-01T17:07:03.7017874Z ##[group]Runner Image Provisioner
-lang-test	Set up job	2026-12-01T17:07:03.7018624Z Hosted Compute Agent
-lang-test	Set up job	2026-12-01T17:07:03.7019167Z Version: 20261111.635
-lang-test	Set up job	2026-12-01T17:07:03.7019688Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
-lang-test	Set up job	2026-12-01T17:07:03.7020295Z Build Date: 2026-11-11T01:49:01Z
-lang-test	Set up job	2026-12-01T17:07:03.7020914Z Worker ID: {d6346ab2-fdc7-408d-8f32-787d63d46baf}
-lang-test	Set up job	2026-12-01T17:07:03.7021505Z Region: westus2
-lang-test	Set up job	2026-12-01T17:07:03.7021975Z Cloud: Azure
-lang-test	Set up job	2026-12-01T17:07:03.7022654Z ##[endgroup]
-lang-test	Set up job	2026-12-01T17:07:03.7023921Z ##[group]Operating System
-lang-test	Set up job	2026-12-01T17:07:03.7024515Z Ubuntu
-lang-test	Set up job	2026-12-01T17:07:03.7024950Z 26.04.1
-lang-test	Set up job	2026-12-01T17:07:03.7025402Z LTS
-lang-test	Set up job	2026-12-01T17:07:03.7025840Z ##[endgroup]
-lang-test	Set up job	2026-12-01T17:07:03.7026321Z ##[group]Runner Image
-lang-test	Set up job	2026-12-01T17:07:03.7026831Z Image: ubuntu-26.04
-lang-test	Set up job	2026-12-01T17:07:03.7027293Z Version: 20261122.9.1
-lang-test	Set up job	2026-12-01T17:07:03.7028118Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
-lang-test	Set up job	2026-12-01T17:07:03.7029585Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
-lang-test	Set up job	2026-12-01T17:07:03.7030371Z ##[endgroup]
-lang-test	Set up job	2026-12-01T17:07:03.7031337Z ##[group]GITHUB_TOKEN Permissions
-lang-test	Set up job	2026-12-01T17:07:03.7033294Z Contents: read
-lang-test	Set up job	2026-12-01T17:07:03.7033875Z Metadata: read
-lang-test	Set up job	2026-12-01T17:07:03.7034736Z Packages: read
-lang-test	Set up job	2026-12-01T17:07:03.7035207Z ##[endgroup]
-lang-test	Set up job	2026-12-01T17:07:03.7036928Z Secret source: Actions
-lang-test	Set up job	2026-12-01T17:07:03.7037792Z Cache mode: write
-lang-test	Set up job	2026-12-01T17:07:03.7038415Z Prepare workflow directory
-lang-test	Set up job	2026-12-01T17:07:03.7308680Z Prepare all required actions
-lang-test	Set up job	2026-12-01T17:07:03.7365553Z Getting action download info
-lang-test	Set up job	2026-12-01T17:07:04.2847929Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
-lang-test	Set up job	2026-12-01T17:07:04.4880942Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
-lang-test	Set up job	2026-12-01T17:07:04.6624702Z Complete job name: lang-test
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	﻿2026-12-01T17:07:04.7130601Z ##[group]Pull down action image 'utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37'
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:04.7990703Z ##[command]/usr/bin/docker pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:05.6401056Z 3.13-ubuntu-test-37: Pulling from utkusarioglu/conda-econ-devcontainer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0963356Z 4f4fb700ef54: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0964664Z c9e63d6f35cf: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0965481Z 9bf9c1d5440c: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0968643Z 4f4fb700ef54: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0969702Z b00e6cedf4d8: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0970256Z 57995fe0520a: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0970832Z a76b0ac3d7c5: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0971310Z ad651b543494: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0971693Z 4f4fb700ef54: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0972101Z 4f4fb700ef54: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0972596Z 4f4fb700ef54: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0972861Z 36c502437190: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0973392Z 4f4fb700ef54: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0973640Z 01a5e0cd357a: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0973964Z b7ce941bed0b: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0974267Z 6566f7aba124: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0974500Z cb9737cdc310: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0974789Z e689ea2973d8: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0975069Z 5251660852ee: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0975315Z 6849e550afc7: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0975601Z 155bf9431335: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0975868Z 2ce2a76b1ced: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0976109Z 8533ee3eed2d: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0976487Z e347b4229e62: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0976753Z e26547949e38: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0977071Z 22cf2eccf807: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0977450Z afdbadabeca3: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0977810Z 562d916c85b8: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0978174Z 7bd9d98d75f8: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0978858Z a47bb21e250c: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0979094Z d58ff898bd56: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0979426Z 06f29c1f8e87: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0979792Z 0a2913546c73: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0980200Z 369eba8f568c: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.0980562Z 74d437f33d0e: Pulling fs layer
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.1680675Z 4f4fb700ef54: Already exists
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6695034Z b7ce941bed0b: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6719826Z 6566f7aba124: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6720995Z 22cf2eccf807: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6732421Z afdbadabeca3: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6732952Z a47bb21e250c: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6733332Z e26547949e38: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6733668Z cb9737cdc310: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6737894Z 7bd9d98d75f8: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6804064Z c9e63d6f35cf: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6815595Z 57995fe0520a: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6827909Z a76b0ac3d7c5: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6830978Z ad651b543494: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6834175Z 01a5e0cd357a: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6837665Z 9bf9c1d5440c: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.6846949Z 36c502437190: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.9689200Z e689ea2973d8: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:06.9703832Z 74d437f33d0e: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:07.0716256Z 44136fa355b3: Already exists
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.2664822Z b00e6cedf4d8: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.3657249Z 06f29c1f8e87: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.3674922Z 8533ee3eed2d: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4666072Z e347b4229e62: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4666707Z 5251660852ee: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4667026Z 2ce2a76b1ced: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4686543Z d58ff898bd56: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4687452Z 6849e550afc7: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4687999Z 0a2913546c73: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4698048Z 155bf9431335: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.4708345Z 369eba8f568c: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:08.5656359Z f96aaa6dccd6: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:09.9775978Z 57995fe0520a: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:09.9871825Z b00e6cedf4d8: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:10.0794630Z a76b0ac3d7c5: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:10.0810068Z ad651b543494: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:10.0849800Z 36c502437190: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:10.1873293Z 01a5e0cd357a: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:10.8000534Z 369eba8f568c: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:12.0938739Z 0a2913546c73: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:13.7788047Z e347b4229e62: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:14.9689044Z 6566f7aba124: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:16.2723034Z cb9737cdc310: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:17.1782421Z 5251660852ee: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:17.6714822Z 7bd9d98d75f8: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:18.0768565Z 8533ee3eed2d: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:18.5749970Z 74d437f33d0e: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:19.3733410Z 9bf9c1d5440c: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:23.2680804Z b7ce941bed0b: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:23.9648863Z 562d916c85b8: Download complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:23.9739676Z e689ea2973d8: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:23.9789066Z 6849e550afc7: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:24.0705464Z afdbadabeca3: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:24.0732041Z e26547949e38: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:24.0780114Z 06f29c1f8e87: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:24.4708510Z 2ce2a76b1ced: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:25.7733025Z d58ff898bd56: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:25.7745178Z 155bf9431335: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:25.8698055Z 22cf2eccf807: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:58.4696753Z 562d916c85b8: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:58.7690693Z a47bb21e250c: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:59.0683592Z c9e63d6f35cf: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:59.7671134Z 4f4fb700ef54: Pull complete
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:59.7671601Z Digest: sha256:c58b8ecbbc4d553ed7c1388b8a5e720e8fda713fe5278fc179e2bcf055e96057
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:59.7673030Z Status: Downloaded newer image for utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:59.7698279Z docker.io/utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
-lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:07:59.7732758Z ##[endgroup]
-lang-test	Run actions/checkout@v7	﻿2026-12-01T17:07:59.8710575Z ##[group]Run actions/checkout@v7
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8711207Z with:
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8711392Z   fetch-depth: 1
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8711764Z   repository: utkusarioglu/backtesting-workshop
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8714139Z   token: ***
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8714318Z   ssh-strict: true
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8714495Z   ssh-user: git
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8714673Z   persist-credentials: true
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8714866Z   clean: true
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8715040Z   sparse-checkout-cone-mode: true
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8715251Z   fetch-tags: false
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8715420Z   show-progress: true
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8715588Z   lfs: false
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8715739Z   submodules: false
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8715936Z   set-safe-directory: true
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8716133Z   allow-unsafe-pr-checkout: false
-lang-test	Run actions/checkout@v7	2026-12-01T17:07:59.8716527Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7235069Z Syncing repository: utkusarioglu/backtesting-workshop
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7236607Z ##[group]Getting Git version info
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7237176Z Working directory is '/home/runner/work/backtesting-workshop/backtesting-workshop'
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7238062Z [command]/usr/bin/git version
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7281340Z git version 2.56.1
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7297959Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7307027Z Temporarily overriding HOME='/home/runner/work/_temp/2f43b01b-fc6f-40c5-9668-56d160bf722d' before making global git config changes
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7307920Z Adding repository directory to the temporary git global config as a safe directory
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7311899Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/backtesting-workshop/backtesting-workshop
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7453783Z Deleting the contents of '/home/runner/work/backtesting-workshop/backtesting-workshop'
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7454636Z ##[group]Determining repository object format
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7463076Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7463880Z ##[group]Initializing the repository
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7464449Z [command]/usr/bin/git init /home/runner/work/backtesting-workshop/backtesting-workshop
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7589954Z hint: Using 'master' as the name for the initial branch. This default branch name
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7590690Z hint: will change to "main" in Git 3.0. To configure the initial branch name
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7591219Z hint: to use in all of your new repositories, which will suppress this warning,
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7591536Z hint: call:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7591780Z hint:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7592085Z hint: 	git config --global init.defaultBranch <name>
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7592501Z hint:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7592739Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7593259Z hint: 'development'. The just-created branch can be renamed via this command:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7593603Z hint:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7593776Z hint: 	git branch -m <name>
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7593975Z hint:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7594271Z hint: Disable this message with "git config set advice.defaultBranchName false"
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7596492Z Initialized empty Git repository in /home/runner/work/backtesting-workshop/backtesting-workshop/.git/
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7622012Z [command]/usr/bin/git remote add origin https://github.com/utkusarioglu/backtesting-workshop
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7749139Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7749528Z ##[group]Disabling automatic garbage collection
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7749954Z [command]/usr/bin/git config --local gc.auto 0
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7808870Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7809403Z ##[group]Setting up auth
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7809778Z Removing SSH command configuration
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7815789Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.7851619Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.9530940Z Removing HTTP extra header
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.9536639Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.9573414Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.9828132Z Removing includeIf entries pointing to credentials config files
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.9828644Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:00.9859539Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.0106849Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.0987647Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path /home/runner/work/_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.1450736Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.1751460Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.1786395Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.1956479Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.1956851Z ##[group]Fetching the repository
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:01.1964359Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +13e0c8ab2bdbc4a7f6dac04796c824a822df3cfb:refs/remotes/origin/feat/income-and-wealth-inequality
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5295618Z From https://github.com/utkusarioglu/backtesting-workshop
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5296535Z  * [new ref]         13e0c8ab2bdbc4a7f6dac04796c824a822df3cfb -> origin/feat/income-and-wealth-inequality
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5304822Z [command]/usr/bin/git branch --list --remote origin/feat/income-and-wealth-inequality
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5329799Z   origin/feat/income-and-wealth-inequality
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5337274Z [command]/usr/bin/git rev-parse refs/remotes/origin/feat/income-and-wealth-inequality
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5358945Z 13e0c8ab2bdbc4a7f6dac04796c824a822df3cfb
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5362611Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5363125Z ##[group]Determining the checkout info
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5363796Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5366886Z [command]/usr/bin/git sparse-checkout disable
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5410772Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5507947Z ##[group]Checking out the ref
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.5508889Z [command]/usr/bin/git checkout --progress --force -B feat/income-and-wealth-inequality refs/remotes/origin/feat/income-and-wealth-inequality
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.7290297Z Switched to a new branch 'feat/income-and-wealth-inequality'
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.7293830Z branch 'feat/income-and-wealth-inequality' set up to track 'origin/feat/income-and-wealth-inequality'.
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.7319506Z ##[endgroup]
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.7364419Z [command]/usr/bin/git log -1 --format=%H
-lang-test	Run actions/checkout@v7	2026-12-01T17:08:02.7388094Z 13e0c8ab2bdbc4a7f6dac04796c824a822df3cfb
-lang-test	Run mkdir -p artifacts	﻿2026-12-01T17:08:02.7558182Z ##[group]Run mkdir -p artifacts
-lang-test	Run mkdir -p artifacts	2026-12-01T17:08:02.7558476Z ^[[36;1mmkdir -p artifacts^[[0m
-lang-test	Run mkdir -p artifacts	2026-12-01T17:08:02.7558851Z ^[[36;1mchmod -R 777 .^[[0m
-lang-test	Run mkdir -p artifacts	2026-12-01T17:08:02.7559076Z ^[[36;1mcurr_date="$(date '+%Y-%m-%d %H:%m:%S')"^[[0m
-lang-test	Run mkdir -p artifacts	2026-12-01T17:08:02.7559359Z ^[[36;1mecho "$curr_date" >> artifacts/timestamp.log^[[0m
-lang-test	Run mkdir -p artifacts	2026-12-01T17:08:02.7593340Z shell: /usr/bin/bash -e {0}
-lang-test	Run mkdir -p artifacts	2026-12-01T17:08:02.7593566Z ##[endgroup]
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	﻿2026-12-01T17:08:02.7808255Z ##[group]Run docker://utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:02.7808600Z with:
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:02.7808910Z   args: /github/workspace/scripts/gh/container.sh \ econ \ src/scripts/gh/do.py \ artifacts
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:02.7809259Z ##[endgroup]
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:02.7885992Z ##[command]/usr/bin/docker run --name utkusarioglucondaecondevcontainer313ubuntutest37_1f7b86 --label 966be8 --workdir /github/workspace --rm -e "INPUT_ARGS" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_STATE" -e "GITHUB_OUTPUT" -e "GITHUB_ARTIFACTS" -e "GITHUB_ARTIFACTS_LIST" -e "RUNNER_OS" -e "RUNNER_ARCH" -e "RUNNER_NAME" -e "RUNNER_ENVIRONMENT" -e "RUNNER_TOOL_CACHE" -e "RUNNER_TEMP" -e "RUNNER_WORKSPACE" -e "ACTIONS_RUNTIME_URL" -e "ACTIONS_RUNTIME_TOKEN" -e "ACTIONS_CACHE_URL" -e "ACTIONS_RESULTS_URL" -e "ACTIONS_CACHE_MODE" -e "ACTIONS_ORCHESTRATION_ID" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work/_temp":"/github/runner_temp" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" -v "/home/runner/work/_temp/_runner_file_commands":"/github/file_commands" -v "/home/runner/work/backtesting-workshop/backtesting-workshop":"/github/workspace" utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37 /github/workspace/scripts/gh/container.sh \ econ \ src/scripts/gh/do.py \ artifacts
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:06.3879251Z -------------------
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:06.3879572Z C.UTF8
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:06.3911616Z user: 1000
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:06.3936567Z group: 1000
-lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:08:06.4121385Z critical libmamba Cannot activate, prefix does not exist at: '\'
-lang-test	Post Run actions/checkout@v7	﻿2026-12-01T17:08:06.5686811Z Post job cleanup.
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6415618Z [command]/usr/bin/git version
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6461713Z git version 2.56.1
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6493724Z Temporarily overriding HOME='/home/runner/work/_temp/c8695a18-3614-4196-a5e0-fccf2a9580a3' before making global git config changes
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6494797Z Adding repository directory to the temporary git global config as a safe directory
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6498821Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/backtesting-workshop/backtesting-workshop
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6533283Z Removing SSH command configuration
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6539184Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6576851Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6871123Z Removing HTTP extra header
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6876228Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.6912869Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7189869Z Removing includeIf entries pointing to credentials config files
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7197259Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7223411Z includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7224295Z includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7224957Z includeif.gitdir:/github/workspace/.git.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7225398Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7231837Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7254328Z /home/runner/work/_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7263494Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-890bc94a\-4b20\-425a\-8301\-1756e0316936\.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7297527Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7319266Z /home/runner/work/_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7335058Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-890bc94a\-4b20\-425a\-8301\-1756e0316936\.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7366886Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7387756Z /github/runner_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7394407Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-890bc94a\-4b20\-425a\-8301\-1756e0316936\.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7425130Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7445528Z /github/runner_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7451963Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-890bc94a\-4b20\-425a\-8301\-1756e0316936\.config
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7482630Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-lang-test	Post Run actions/checkout@v7	2026-12-01T17:08:06.7731745Z Removing credentials config '/home/runner/work/_temp/git-credentials-890bc94a-4b20-425a-8301-1756e0316936.config'
-lang-test	Complete job	﻿2026-12-01T17:08:06.7888285Z Cleaning up orphan processes
+lang-test	Set up job	﻿2026-12-01T17:10:26.5315088Z Current runner version: '2.338.2'
+lang-test	Set up job	2026-12-01T17:10:26.5337068Z ##[group]Runner Image Provisioner
+lang-test	Set up job	2026-12-01T17:10:26.5337902Z Hosted Compute Agent
+lang-test	Set up job	2026-12-01T17:10:26.5338417Z Version: 20261111.635
+lang-test	Set up job	2026-12-01T17:10:26.5339272Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+lang-test	Set up job	2026-12-01T17:10:26.5339959Z Build Date: 2026-11-11T01:49:01Z
+lang-test	Set up job	2026-12-01T17:10:26.5340516Z Worker ID: {e2b0287d-8fb4-4145-8c88-287b01866eb8}
+lang-test	Set up job	2026-12-01T17:10:26.5341166Z Region: westus2
+lang-test	Set up job	2026-12-01T17:10:26.5341664Z Cloud: Azure
+lang-test	Set up job	2026-12-01T17:10:26.5342129Z ##[endgroup]
+lang-test	Set up job	2026-12-01T17:10:26.5343283Z ##[group]Operating System
+lang-test	Set up job	2026-12-01T17:10:26.5343789Z Ubuntu
+lang-test	Set up job	2026-12-01T17:10:26.5344283Z 26.04.1
+lang-test	Set up job	2026-12-01T17:10:26.5344738Z LTS
+lang-test	Set up job	2026-12-01T17:10:26.5345147Z ##[endgroup]
+lang-test	Set up job	2026-12-01T17:10:26.5345693Z ##[group]Runner Image
+lang-test	Set up job	2026-12-01T17:10:26.5346173Z Image: ubuntu-26.04
+lang-test	Set up job	2026-12-01T17:10:26.5346674Z Version: 20261122.9.1
+lang-test	Set up job	2026-12-01T17:10:26.5347550Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+lang-test	Set up job	2026-12-01T17:10:26.5349159Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+lang-test	Set up job	2026-12-01T17:10:26.5349997Z ##[endgroup]
+lang-test	Set up job	2026-12-01T17:10:26.5351024Z ##[group]GITHUB_TOKEN Permissions
+lang-test	Set up job	2026-12-01T17:10:26.5352810Z Contents: read
+lang-test	Set up job	2026-12-01T17:10:26.5353372Z Metadata: read
+lang-test	Set up job	2026-12-01T17:10:26.5354138Z Packages: read
+lang-test	Set up job	2026-12-01T17:10:26.5354597Z ##[endgroup]
+lang-test	Set up job	2026-12-01T17:10:26.5356332Z Secret source: Actions
+lang-test	Set up job	2026-12-01T17:10:26.5357139Z Cache mode: write
+lang-test	Set up job	2026-12-01T17:10:26.5357693Z Prepare workflow directory
+lang-test	Set up job	2026-12-01T17:10:26.5624677Z Prepare all required actions
+lang-test	Set up job	2026-12-01T17:10:26.5684975Z Getting action download info
+lang-test	Set up job	2026-12-01T17:10:27.0286827Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+lang-test	Set up job	2026-12-01T17:10:27.1322780Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+lang-test	Set up job	2026-12-01T17:10:27.2991869Z Complete job name: lang-test
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	﻿2026-12-01T17:10:27.3469971Z ##[group]Pull down action image 'utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37'
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:27.5200064Z ##[command]/usr/bin/docker pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:28.5861605Z 3.13-ubuntu-test-37: Pulling from utkusarioglu/conda-econ-devcontainer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4406106Z 4f4fb700ef54: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4406911Z 7bd9d98d75f8: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4407291Z ad651b543494: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4407664Z b7ce941bed0b: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4408012Z 8533ee3eed2d: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4408319Z b00e6cedf4d8: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4408600Z 4f4fb700ef54: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4408919Z 74d437f33d0e: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4409418Z e689ea2973d8: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4409786Z 9bf9c1d5440c: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4410200Z 01a5e0cd357a: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4410573Z 4f4fb700ef54: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4411096Z 4f4fb700ef54: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4411572Z 369eba8f568c: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4411949Z 2ce2a76b1ced: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4412291Z 0a2913546c73: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4412642Z 36c502437190: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4412995Z d58ff898bd56: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4413382Z 4f4fb700ef54: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4413739Z 06f29c1f8e87: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4414104Z c9e63d6f35cf: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4416045Z 5251660852ee: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4416857Z a76b0ac3d7c5: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4417246Z 155bf9431335: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4417961Z e347b4229e62: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4418543Z 22cf2eccf807: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4421058Z 6566f7aba124: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4422104Z 562d916c85b8: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4423705Z 6849e550afc7: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4425039Z a47bb21e250c: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4426868Z cb9737cdc310: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4427543Z afdbadabeca3: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4427929Z 4f4fb700ef54: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4428358Z e26547949e38: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4428590Z 57995fe0520a: Pulling fs layer
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.4649824Z 4f4fb700ef54: Already exists
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.5664217Z 7bd9d98d75f8: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.6653044Z 44136fa355b3: Already exists
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.6654578Z 74d437f33d0e: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.6655645Z 36c502437190: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.6659275Z e689ea2973d8: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9674880Z 01a5e0cd357a: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9690360Z e26547949e38: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9722749Z f96aaa6dccd6: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9731745Z 5251660852ee: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9739260Z a76b0ac3d7c5: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9747654Z 22cf2eccf807: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9760864Z 155bf9431335: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9809883Z b7ce941bed0b: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9834080Z ad651b543494: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9855572Z 06f29c1f8e87: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9856357Z 8533ee3eed2d: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9868596Z c9e63d6f35cf: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9876591Z 6566f7aba124: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9893054Z 6849e550afc7: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9930139Z afdbadabeca3: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9931362Z a47bb21e250c: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9948107Z b00e6cedf4d8: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:29.9948673Z 57995fe0520a: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:30.2669495Z 9bf9c1d5440c: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:30.2706099Z cb9737cdc310: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:31.2659672Z 0a2913546c73: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:31.6640545Z 369eba8f568c: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:31.8642565Z e347b4229e62: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:31.9639452Z 2ce2a76b1ced: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.1665902Z d58ff898bd56: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.6937973Z b00e6cedf4d8: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.6953717Z 57995fe0520a: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.7756667Z 36c502437190: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.7791539Z 01a5e0cd357a: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.7849255Z a76b0ac3d7c5: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:32.7945866Z ad651b543494: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:33.6030995Z 369eba8f568c: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:34.7887025Z 0a2913546c73: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:36.3922669Z e347b4229e62: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:36.4848243Z 6566f7aba124: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:37.1725071Z 5251660852ee: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:37.1873557Z cb9737cdc310: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:37.2674405Z 7bd9d98d75f8: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:37.3762707Z 8533ee3eed2d: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:37.5657424Z 74d437f33d0e: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:38.3759248Z 9bf9c1d5440c: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:40.2702803Z b7ce941bed0b: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:40.6655676Z e689ea2973d8: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:41.0726202Z 6849e550afc7: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:41.5711922Z afdbadabeca3: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:42.1673629Z e26547949e38: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:43.1678615Z 06f29c1f8e87: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:46.7693494Z 2ce2a76b1ced: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:47.9646155Z 562d916c85b8: Download complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:49.0702848Z d58ff898bd56: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:49.1680382Z 22cf2eccf807: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:10:49.1699971Z 155bf9431335: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.4766595Z a47bb21e250c: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.4775781Z 562d916c85b8: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.5207892Z 4f4fb700ef54: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.5212848Z c9e63d6f35cf: Pull complete
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.5213246Z Digest: sha256:c58b8ecbbc4d553ed7c1388b8a5e720e8fda713fe5278fc179e2bcf055e96057
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.5214111Z Status: Downloaded newer image for utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.5221944Z docker.io/utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
+lang-test	Pull utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:22.5254971Z ##[endgroup]
+lang-test	Run actions/checkout@v7	﻿2026-12-01T17:11:22.5623314Z ##[group]Run actions/checkout@v7
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5624090Z with:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5624297Z   fetch-depth: 1
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5624576Z   repository: utkusarioglu/backtesting-workshop
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5626926Z   token: ***
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5627106Z   ssh-strict: true
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5627280Z   ssh-user: git
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5627470Z   persist-credentials: true
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5627662Z   clean: true
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5627836Z   sparse-checkout-cone-mode: true
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5628050Z   fetch-tags: false
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5628222Z   show-progress: true
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5628391Z   lfs: false
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5628544Z   submodules: false
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5628733Z   set-safe-directory: true
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5629070Z   allow-unsafe-pr-checkout: false
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.5629465Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8341038Z Syncing repository: utkusarioglu/backtesting-workshop
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8342737Z ##[group]Getting Git version info
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8343392Z Working directory is '/home/runner/work/backtesting-workshop/backtesting-workshop'
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8344293Z [command]/usr/bin/git version
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8376348Z git version 2.56.1
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8396413Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8402331Z Temporarily overriding HOME='/home/runner/work/_temp/50180421-afd0-4c2b-a279-8202f450ec79' before making global git config changes
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8403457Z Adding repository directory to the temporary git global config as a safe directory
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8407160Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/backtesting-workshop/backtesting-workshop
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8474049Z Deleting the contents of '/home/runner/work/backtesting-workshop/backtesting-workshop'
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8476313Z ##[group]Determining repository object format
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8477542Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8478088Z ##[group]Initializing the repository
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8481475Z [command]/usr/bin/git init /home/runner/work/backtesting-workshop/backtesting-workshop
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8586711Z hint: Using 'master' as the name for the initial branch. This default branch name
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8587426Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8588054Z hint: to use in all of your new repositories, which will suppress this warning,
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8588535Z hint: call:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8588764Z hint:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8589227Z hint: 	git config --global init.defaultBranch <name>
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8589621Z hint:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8589988Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8590640Z hint: 'development'. The just-created branch can be renamed via this command:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8591147Z hint:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8591397Z hint: 	git branch -m <name>
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8591695Z hint:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8592115Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8598555Z Initialized empty Git repository in /home/runner/work/backtesting-workshop/backtesting-workshop/.git/
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8609887Z [command]/usr/bin/git remote add origin https://github.com/utkusarioglu/backtesting-workshop
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8664925Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8665498Z ##[group]Disabling automatic garbage collection
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8669263Z [command]/usr/bin/git config --local gc.auto 0
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8710112Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8711734Z ##[group]Setting up auth
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8712080Z Removing SSH command configuration
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8717597Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.8756551Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9225735Z Removing HTTP extra header
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9230798Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9259327Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9488573Z Removing includeIf entries pointing to credentials config files
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9494189Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9531067Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9767265Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9803030Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path /home/runner/work/_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:22.9832075Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:23.0555772Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:23.0588813Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:23.0614892Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:23.0615329Z ##[group]Fetching the repository
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:23.0620868Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +fbbc2dea61bd42d6c071ed8c22e7f590921efd19:refs/remotes/origin/feat/income-and-wealth-inequality
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1439988Z From https://github.com/utkusarioglu/backtesting-workshop
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1440857Z  * [new ref]         fbbc2dea61bd42d6c071ed8c22e7f590921efd19 -> origin/feat/income-and-wealth-inequality
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1449259Z [command]/usr/bin/git branch --list --remote origin/feat/income-and-wealth-inequality
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1473962Z   origin/feat/income-and-wealth-inequality
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1481155Z [command]/usr/bin/git rev-parse refs/remotes/origin/feat/income-and-wealth-inequality
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1502005Z fbbc2dea61bd42d6c071ed8c22e7f590921efd19
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1505044Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1505392Z ##[group]Determining the checkout info
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1506024Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1510051Z [command]/usr/bin/git sparse-checkout disable
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1559411Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1656631Z ##[group]Checking out the ref
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.1660371Z [command]/usr/bin/git checkout --progress --force -B feat/income-and-wealth-inequality refs/remotes/origin/feat/income-and-wealth-inequality
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.3443943Z Switched to a new branch 'feat/income-and-wealth-inequality'
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.3448190Z branch 'feat/income-and-wealth-inequality' set up to track 'origin/feat/income-and-wealth-inequality'.
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.3472230Z ##[endgroup]
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.3519896Z [command]/usr/bin/git log -1 --format=%H
+lang-test	Run actions/checkout@v7	2026-12-01T17:11:24.3543097Z fbbc2dea61bd42d6c071ed8c22e7f590921efd19
+lang-test	Run mkdir -p artifacts	﻿2026-12-01T17:11:24.3724246Z ##[group]Run mkdir -p artifacts
+lang-test	Run mkdir -p artifacts	2026-12-01T17:11:24.3724570Z ^[[36;1mmkdir -p artifacts^[[0m
+lang-test	Run mkdir -p artifacts	2026-12-01T17:11:24.3724950Z ^[[36;1mchmod -R 777 .^[[0m
+lang-test	Run mkdir -p artifacts	2026-12-01T17:11:24.3725198Z ^[[36;1mcurr_date="$(date '+%Y-%m-%d %H:%m:%S')"^[[0m
+lang-test	Run mkdir -p artifacts	2026-12-01T17:11:24.3725483Z ^[[36;1mecho "$curr_date" >> artifacts/timestamp.log^[[0m
+lang-test	Run mkdir -p artifacts	2026-12-01T17:11:24.3760926Z shell: /usr/bin/bash -e {0}
+lang-test	Run mkdir -p artifacts	2026-12-01T17:11:24.3761148Z ##[endgroup]
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	﻿2026-12-01T17:11:24.3979711Z ##[group]Run docker://utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:24.3980074Z with:
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:24.3980366Z   args: /github/workspace/scripts/gh/container.sh econ src/scripts/gh/do.py artifacts
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:24.3980706Z ##[endgroup]
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:24.4057822Z ##[command]/usr/bin/docker run --name utkusarioglucondaecondevcontainer313ubuntutest37_b08d91 --label c75372 --workdir /github/workspace --rm -e "INPUT_ARGS" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_STATE" -e "GITHUB_OUTPUT" -e "GITHUB_ARTIFACTS" -e "GITHUB_ARTIFACTS_LIST" -e "RUNNER_OS" -e "RUNNER_ARCH" -e "RUNNER_NAME" -e "RUNNER_ENVIRONMENT" -e "RUNNER_TOOL_CACHE" -e "RUNNER_TEMP" -e "RUNNER_WORKSPACE" -e "ACTIONS_RUNTIME_URL" -e "ACTIONS_RUNTIME_TOKEN" -e "ACTIONS_CACHE_URL" -e "ACTIONS_RESULTS_URL" -e "ACTIONS_CACHE_MODE" -e "ACTIONS_ORCHESTRATION_ID" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work/_temp":"/github/runner_temp" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" -v "/home/runner/work/_temp/_runner_file_commands":"/github/file_commands" -v "/home/runner/work/backtesting-workshop/backtesting-workshop":"/github/workspace" utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37 /github/workspace/scripts/gh/container.sh econ src/scripts/gh/do.py artifacts
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:29.1956383Z -------------------
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:29.1956808Z C.UTF8
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:29.1992053Z user: 1000
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:29.2020002Z group: 1000
+lang-test	Run utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37	2026-12-01T17:11:29.2401184Z python: can't open file '/github/workspace/src/scripts/gh/do.py': [Errno 2] No such file or directory
+lang-test	Post Run actions/checkout@v7	﻿2026-12-01T17:11:29.4357638Z Post job cleanup.
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5078372Z [command]/usr/bin/git version
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5123916Z git version 2.56.1
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5155630Z Temporarily overriding HOME='/home/runner/work/_temp/3860df61-f0d9-4011-88aa-f38e83258a3c' before making global git config changes
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5156738Z Adding repository directory to the temporary git global config as a safe directory
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5160103Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/backtesting-workshop/backtesting-workshop
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5191423Z Removing SSH command configuration
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5196571Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5229143Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5544222Z Removing HTTP extra header
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5549681Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5584253Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5853278Z Removing includeIf entries pointing to credentials config files
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5858550Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5881629Z includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5882383Z includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5882804Z includeif.gitdir:/github/workspace/.git.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5883091Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5888570Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5908587Z /home/runner/work/_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5917108Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-8548993a\-ea67\-40ec\-8bc7\-3db3fafec121\.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5979527Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.5999683Z /home/runner/work/_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6013411Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/backtesting-workshop/backtesting-workshop/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-8548993a\-ea67\-40ec\-8bc7\-3db3fafec121\.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6041596Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6061061Z /github/runner_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6066630Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-8548993a\-ea67\-40ec\-8bc7\-3db3fafec121\.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6094534Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6113577Z /github/runner_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6119395Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-8548993a\-ea67\-40ec\-8bc7\-3db3fafec121\.config
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6149794Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lang-test	Post Run actions/checkout@v7	2026-12-01T17:11:29.6400098Z Removing credentials config '/home/runner/work/_temp/git-credentials-8548993a-ea67-40ec-8bc7-3db3fafec121.config'
+lang-test	Complete job	﻿2026-12-01T17:11:29.6551892Z Cleaning up orphan processes

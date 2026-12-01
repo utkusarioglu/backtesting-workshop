@@ -20,7 +20,7 @@ jobs:
 
       - uses: docker://utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
         with: 
-          args: /github/workspace/scripts/gh/container.sh econ src/scripts/gh/do.py artifacts
+          args: /github/workspace/scripts/gh/container.sh econ scripts/gh/do.py artifacts
 
       - run: ls -al artifacts
 
