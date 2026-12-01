@@ -8,23 +8,31 @@ jobs:
   lang-test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - name: Checkout
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
-      - run: |
+      - name: Adjust permissions
+        run: |
           mkdir -p artifacts
           chmod -R 777 .
+
+      - name: Create timestamp file
+        run: |
           curr_date="$(date '+%Y-%m-%d %H:%m:%S')"
-          echo "$curr_date" >> artifacts/timestamp.log
+          echo "$curr_date" >> artifacts/gh-timestamp.log
 
-      - uses: docker://utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
+      - name: Run script
+        uses: docker://utkusarioglu/conda-econ-devcontainer:3.13-ubuntu-test-37
         with: 
-          args: /github/workspace/scripts/gh/container.sh econ src/vectorbt/back/fp.py artifacts
+          args: scripts/gh/container.sh econ src/vectorbt/back/fp.py artifacts
 
-      - run: ls -al artifacts
+      - name: List files
+        run: ls -al artifacts
 
-      - uses: actions/upload-artifact@v7
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v7
         with:
           name: DispatchArtifacts
           path: artifacts/*
